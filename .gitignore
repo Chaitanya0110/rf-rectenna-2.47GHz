@@ -1,0 +1,26 @@
+# HFSS / Electronics Desktop
+*.aedt.lock
+*.aedtresults/
+*.aedt.q.complete
+*.asol
+*.semaphore
+*.tmp
+
+# LTspice generated output (large, regenerated on every run)
+*.raw
+*.op.raw
+*.log
+*.net
+*.fra
+*.bak
+*.backup
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,63 @@
+*$
+* BEGIN ANSOFT HEADER
+* node 1    1:1
+*   Format: PSpice
+*   Topckt: antenna
+*     Date: Fri Nov 20 17:23:48 2026
+*    Notes: Frequency range: 2.2e+09 to 2.7e+09 Hz, 101 points
+*         : Maximum number of poles: 10000
+*         : S-Matrix fitting error tolerance: 0.005
+*         : Causality check tolerance: auto
+*         : Passivity enforcement: off
+*         : Causality enforcement: off
+*         : Fitting method: FastFit
+*         : Matrix fitting: By entire matrix (required by FastFit)
+*         : Ensure Z-parameter accuracy: on
+*         : Relative error control: off
+*         : Common ground option: on
+*         : Final fitting error: 4.69919e-11
+*         : Final model order: 6
+* END ANSOFT HEADER
+
+.subckt antenna 1
+Vam1 1 n2 dc 0
+Rport1 n2 0 50
+
+Fi1 0 ni1 Vam1 50
+Gi1 0 ni1 1 0 1
+Rt1 ni1 0 1
+
+Ca1 ns1 0 1e-12
+Ca2 ns2 0 1e-12
+Ra1 ns1 0 179.848066459
+Ra2 ns2 0 179.848066459
+Ga1 ns1 0 ns2 0 -0.0212110720588
+Ga2 ns2 0 ns1 0 0.0212110720588
+Ca3 ns3 0 1e-12
+Ca4 ns4 0 1e-12
+Ra3 ns3 0 127.720067908
+Ra4 ns4 0 127.720067908
+Ga3 ns3 0 ns4 0 -0.0108545229622
+Ga4 ns4 0 ns3 0 0.0108545229622
+Ca5 ns5 0 1e-12
+Ca6 ns6 0 1e-12
+Ra5 ns5 0 1469.56671371
+Ra6 ns6 0 1469.56671371
+Ga5 ns5 0 ns6 0 -0.0155118874934
+Ga6 ns6 0 ns5 0 0.0155118874934
+
+Gb1_1 ns1 0 ni1 0 -0.00316756855693
+Gb2_1 ns2 0 ni1 0 0.0218382868267
+Gb3_1 ns3 0 ni1 0 -0.00539066481252
+Gb4_1 ns4 0 ni1 0 -0.0126138010709
+Gb5_1 ns5 0 ni1 0 0.00377553156516
+Gb6_1 ns6 0 ni1 0 -0.0153761140091
+
+Gc1_1 0 n2 ns1 0 -0.0100331320705
+Gc1_2 0 n2 ns2 0 0.0133954828657
+Gc1_3 0 n2 ns3 0 -0.0275623799479
+Gc1_4 0 n2 ns4 0 0.0414992979202
+Gc1_5 0 n2 ns5 0 -0.000444634311535
+Gc1_6 0 n2 ns6 0 -0.0019674707851
+Gd1_1 0 n2 ni1 0 5.0139752473e-12
+.ends
