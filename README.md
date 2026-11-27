@@ -68,7 +68,7 @@ Peak gain is 3.58 dB at 2.47 GHz (Phi = 0, Theta = 0). The main lobe points broa
 
 | 3D gain pattern | Pattern on the antenna |
 |---|---|
-| <img src="docs/images/Gain-plot.png" alt="3D gain plot" width="100%"> | <img src="docs/images/Screenshot_2026-11-24_144750.png" alt="Radiation pattern overlaid on the antenna" width="100%"> |
+| <img src="docs/images/Gain-plot.png" alt="3D gain plot" width="100%"> | <img src="docs/images/Screenshot 2026-11-24 144750.png" alt="Radiation pattern overlaid on the antenna" width="100%"> |
 
 ---
 
