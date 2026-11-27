@@ -38,8 +38,6 @@ Simulation of an RF energy-harvesting front end (rectenna) for the 2.4 GHz ISM b
 | Solver setup | Adaptive at 2.45 GHz, max delta S = 0.02, up to 12 passes |
 | Frequency sweep | 2.2 - 2.7 GHz, 5 MHz step (interpolating) |
 
-![Dimensioned top view](docs/images/antenna_layout.png)
-
 ### Model views
 
 | Top | Bottom (ground plane) |
@@ -93,8 +91,6 @@ Peak gain is 3.58 dB at 2.47 GHz (Phi = 0, Theta = 0). The main lobe points broa
 ### Output voltage at 0 dBm input (R1 = 470 kOhm)
 
 V(out) settles at about 7.3 V.
-
-![Vout at 0 dBm](docs/images/V_out_0dbm_main_.png)
 
 ### Input power sweep (R1 = 470 kOhm)
 
